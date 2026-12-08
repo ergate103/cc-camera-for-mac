@@ -10,10 +10,8 @@ description: Use when the user wants to take a photo or scan a document with the
 ## 실행
 
 ```bash
-bash <이 스킬 폴더>/scripts/capture.sh --out <저장 폴더> [--scan] [--timeout 180]
+bash "${CLAUDE_SKILL_DIR}/scripts/capture.sh" --out <저장 폴더> [--scan] [--timeout 180]
 ```
-
-`<이 스킬 폴더>`는 스킬을 불러올 때 Claude Code가 알려 주는 "Base directory for this skill" 경로다.
 
 - `--out`: 사용자가 폴더를 말하지 않았으면 세션 scratchpad 폴더를 준다. 생략하면 현재 폴더에 저장되니 프로젝트 폴더에서 실행할 때 특히 지정한다.
 - `--scan`: 사진 대신 문서 스캔. 결과는 PDF로, 스캔 이미지가 레터 크기 페이지 안에 들어간다. 여러 장을 스캔하면 PDF 하나에 페이지로 이어 붙는다. 문서를 뒤집어 스캔하면 PDF도 뒤집힌 채로 온다. 같은 페이지가 여러 번 들어오는 건 iOS 스캐너의 자동 촬영 때문이다. Mac에서는 끌 수 없고, 폰 스캔 화면 위쪽의 "자동"을 "수동"으로 바꿔도 다음 스캔에서 다시 "자동"으로 돌아온다(실측). 매번 바꾸라고 안내한다.

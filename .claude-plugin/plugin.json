@@ -1,0 +1,10 @@
+{
+  "name": "cc-camera-for-mac",
+  "description": "Take photos and scan documents with your iPhone via macOS Continuity Camera, and hand them to Claude.",
+  "author": {
+    "name": "Joon Choi",
+    "url": "https://github.com/ergate103"
+  },
+  "homepage": "https://github.com/ergate103/cc-camera-for-mac",
+  "license": "MIT"
+}

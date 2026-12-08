@@ -14,11 +14,26 @@ Use your **iPhone camera in Claude Code**. This [Claude Code](https://claude.com
 
 ## Install
 
+In Claude Code, run:
+
+```
+/plugin install cc-camera-for-mac --marketplace ergate103/cc-camera-for-mac
+```
+
+On Claude Code older than 2.1.275, add the marketplace first, then install:
+
+```
+/plugin marketplace add ergate103/cc-camera-for-mac
+/plugin install cc-camera-for-mac@cc-camera-for-mac
+```
+
+Installed as a plugin, the skill is called `/cc-camera-for-mac:cc-camera-for-mac`. You rarely need to type it: just ask Claude to take a photo.
+
+Prefer a plain skill with the short `/cc-camera-for-mac` command? Clone it instead, then start a new session:
+
 ```bash
 git clone https://github.com/ergate103/cc-camera-for-mac ~/.claude/skills/cc-camera-for-mac
 ```
-
-Restart Claude Code, or start a new session, so it picks up the skill.
 
 ## Usage
 
@@ -66,11 +81,26 @@ Mac 옆에 있는 iPhone으로 사진을 찍거나 문서를 스캔해서 Claude
 
 ### 설치
 
+Claude Code에서 실행하세요.
+
+```
+/plugin install cc-camera-for-mac --marketplace ergate103/cc-camera-for-mac
+```
+
+Claude Code 2.1.275보다 낮은 버전이면 마켓플레이스를 먼저 추가한 뒤 설치합니다.
+
+```
+/plugin marketplace add ergate103/cc-camera-for-mac
+/plugin install cc-camera-for-mac@cc-camera-for-mac
+```
+
+플러그인으로 설치하면 명령 이름이 `/cc-camera-for-mac:cc-camera-for-mac`이 됩니다. 직접 칠 일은 거의 없고, "폰으로 찍어서 보여줄게"처럼 말하면 됩니다.
+
+짧은 `/cc-camera-for-mac`으로 부르고 싶으면 플러그인 대신 직접 받고 새 세션을 여세요.
+
 ```bash
 git clone https://github.com/ergate103/cc-camera-for-mac ~/.claude/skills/cc-camera-for-mac
 ```
-
-설치한 뒤 Claude Code를 다시 시작하거나 새 세션을 열면 스킬이 인식됩니다.
 
 ### 사용
 

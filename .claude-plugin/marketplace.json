@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cc-camera-for-mac",
+  "description": "Use your iPhone camera in Claude Code on macOS.",
+  "owner": {
+    "name": "Joon Choi",
+    "url": "https://github.com/ergate103"
+  },
+  "plugins": [
+    {
+      "name": "cc-camera-for-mac",
+      "description": "Take photos and scan documents with your iPhone via macOS Continuity Camera, and hand them to Claude.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
