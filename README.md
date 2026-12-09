@@ -1,6 +1,6 @@
 # cc-camera-for-mac
 
-![Demo: ask Claude Code to look at a receipt, shoot it on your iPhone, and Claude reads it](demo/demo.gif)
+![Demo: Claude Code on a Mac opens the iPhone camera through Continuity Camera, the photo comes back to the Mac, and Claude reads the receipt](demo/link.gif)
 
 Use your **iPhone camera in Claude Code**. This [Claude Code](https://claude.com/claude-code) skill (Agent Skill) lets Claude take a photo or scan a document with your iPhone from your Mac, using macOS Continuity Camera. Say "/cc-camera-for-mac" (or "let me take a photo of this"), shoot on your phone, and Claude gets the JPEG or PDF and keeps working with it: read a receipt, check a label, digitize a paper form.
 
